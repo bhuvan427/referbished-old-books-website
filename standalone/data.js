@@ -1,0 +1,107 @@
+// Book data
+const books = [
+    {
+        id: "1",
+        title: "To Kill a Mockingbird",
+        author: "Harper Lee",
+        price: 12.99,
+        category: "old",
+        image: "https://images.unsplash.com/photo-1544947950-fa07a98d237f?w=400&h=600&fit=crop",
+        condition: "Good",
+        description: "A classic American novel about racial injustice and childhood innocence in the Deep South.",
+        isbn: "978-0061120084",
+        publisher: "Harper Perennial",
+        year: 1960
+    },
+    {
+        id: "2",
+        title: "1984",
+        author: "George Orwell",
+        price: 14.99,
+        category: "refurbished",
+        image: "https://images.unsplash.com/photo-1495446815901-a7297e633e8d?w=400&h=600&fit=crop",
+        condition: "Like New",
+        description: "A dystopian social science fiction novel and cautionary tale about the dangers of totalitarianism.",
+        isbn: "978-0451524935",
+        publisher: "Signet Classic",
+        year: 1949
+    },
+    {
+        id: "3",
+        title: "Pride and Prejudice",
+        author: "Jane Austen",
+        price: 10.99,
+        category: "old",
+        image: "https://images.unsplash.com/photo-1543002588-bfa74002ed7e?w=400&h=600&fit=crop",
+        condition: "Fair",
+        description: "A romantic novel of manners that chronicles the emotional development of Elizabeth Bennet.",
+        isbn: "978-0141439518",
+        publisher: "Penguin Classics",
+        year: 1813
+    },
+    {
+        id: "4",
+        title: "The Great Gatsby",
+        author: "F. Scott Fitzgerald",
+        price: 13.99,
+        category: "refurbished",
+        image: "https://images.unsplash.com/photo-1512820790803-83ca734da794?w=400&h=600&fit=crop",
+        condition: "Excellent",
+        description: "A novel about the American Dream set in the Jazz Age on Long Island.",
+        isbn: "978-0743273565",
+        publisher: "Scribner",
+        year: 1925
+    },
+    {
+        id: "5",
+        title: "Moby Dick",
+        author: "Herman Melville",
+        price: 15.99,
+        category: "old",
+        image: "https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?w=400&h=600&fit=crop",
+        condition: "Good",
+        description: "The narrative of Captain Ahab's obsessive quest for revenge on Moby Dick, the white whale.",
+        isbn: "978-0142437247",
+        publisher: "Penguin Classics",
+        year: 1851
+    },
+    {
+        id: "6",
+        title: "The Catcher in the Rye",
+        author: "J.D. Salinger",
+        price: 11.99,
+        category: "refurbished",
+        image: "https://images.unsplash.com/photo-1519682337058-a94d519337bc?w=400&h=600&fit=crop",
+        condition: "Like New",
+        description: "A story about teenage rebellion and alienation told by Holden Caulfield.",
+        isbn: "978-0316769174",
+        publisher: "Little, Brown and Company",
+        year: 1951
+    },
+    {
+        id: "7",
+        title: "Jane Eyre",
+        author: "Charlotte Brontë",
+        price: 12.49,
+        category: "old",
+        image: "https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=400&h=600&fit=crop",
+        condition: "Good",
+        description: "A novel follows the experiences of its eponymous heroine, including her growth to adulthood.",
+        isbn: "978-0141441146",
+        publisher: "Penguin Classics",
+        year: 1847
+    },
+    {
+        id: "8",
+        title: "Wuthering Heights",
+        author: "Emily Brontë",
+        price: 13.49,
+        category: "refurbished",
+        image: "https://images.unsplash.com/photo-1516979187457-637abb4f9353?w=400&h=600&fit=crop",
+        condition: "Excellent",
+        description: "A tale of passion and revenge set on the Yorkshire moors.",
+        isbn: "978-0141439556",
+        publisher: "Penguin Classics",
+        year: 1847
+    }
+];
